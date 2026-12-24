@@ -1,0 +1,23 @@
+# Crystal
+/lib/
+/bin/
+.shards/
+shard.lock
+*.dwarf
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local exports and temporary files
+*.local.json
+*.tmp
+coverage/
